@@ -1,0 +1,6 @@
+:HL["/folio-lite/_next/static/chunks/0drm8k498pz1l.css","style"]
+:HL["/folio-lite/_next/static/media/48eea41d8317494f-s.p.0wiir8udbzjvx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/folio-lite/_next/static/media/53897e768d329f66-s.p.3t6q91iet4nsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/folio-lite/_next/static/media/8056169c9d560660-s.p.41rroleoq1br7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"_nnMYDDlFBHa8et2o0ZI1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
